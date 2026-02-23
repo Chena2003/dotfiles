@@ -1,0 +1,99 @@
+# Ayu Mirage
+[flavor]
+use = "ayu-mirage"
+
+[manager]
+cwd = { fg = "#ffcc66" }
+
+hovered         = { fg = "#1f2430", bg = "#ffcc66" }
+preview_hovered = { underline = true }
+
+find_keyword  = { fg = "#ffd580", italic = true }
+find_position = { fg = "#f28779", bg = "reset", italic = true }
+
+marker_copied  = { fg = "#bae67e", bg = "#bae67e" }
+marker_cut     = { fg = "#ff3333", bg = "#ff3333" }
+marker_marked  = { fg = "#73d0ff", bg = "#73d0ff" }
+marker_selected = { fg = "#ffcc66", bg = "#ffcc66" }
+
+tab_active   = { fg = "#1f2430", bg = "#ffcc66" }
+tab_inactive = { fg = "#cbccc6", bg = "#34455a" }
+tab_width    = 1
+
+count_copied   = { fg = "#1f2430", bg = "#bae67e" }
+count_cut      = { fg = "#1f2430", bg = "#ff3333" }
+count_selected = { fg = "#1f2430", bg = "#ffcc66" }
+
+border_symbol = "│"
+border_style  = { fg = "#4d5566" }
+
+[status]
+separator_open  = ""
+separator_close = ""
+separator_style = { fg = "#34455a", bg = "#34455a" }
+
+mode_normal = { fg = "#1f2430", bg = "#ffcc66", bold = true }
+mode_select = { fg = "#1f2430", bg = "#bae67e", bold = true }
+mode_unset  = { fg = "#1f2430", bg = "#f28779", bold = true }
+
+progress_label  = { fg = "#cbccc6", bold = true }
+progress_normal = { fg = "#73d0ff", bg = "#34455a" }
+progress_error  = { fg = "#ff3333", bg = "#34455a" }
+
+permissions_t = { fg = "#bae67e" }
+permissions_r = { fg = "#ffcc66" }
+permissions_w = { fg = "#ff3333" }
+permissions_x = { fg = "#73d0ff" }
+permissions_s = { fg = "#4d5566" }
+
+[input]
+border   = { fg = "#ffcc66" }
+title    = { fg = "#ffcc66" }
+value    = { fg = "#cbccc6" }
+selected = { reversed = true }
+
+[completion]
+border   = { fg = "#73d0ff" }
+active   = { bg = "#34455a" }
+inactive = { fg = "#4d5566" }
+
+[tasks]
+border  = { fg = "#73d0ff" }
+title   = {}
+hovered = { underline = true }
+
+[which]
+mask            = { bg = "#1f2430" }
+cand            = { fg = "#73d0ff" }
+rest            = { fg = "#4d5566" }
+desc            = { fg = "#ffcc66" }
+separator       = "  "
+separator_style = { fg = "#4d5566" }
+
+[help]
+on      = { fg = "#ffcc66" }
+run     = { fg = "#73d0ff" }
+desc    = { fg = "#cbccc6" }
+hovered = { bg = "#34455a", bold = true }
+footer  = { fg = "#1f2430", bg = "#cbccc6" }
+
+[filetype]
+rules = [
+  { mime = "image/*",     fg = "#ffd580" },
+  { mime = "video/*",     fg = "#f28779" },
+  { mime = "audio/*",     fg = "#f28779" },
+  { mime = "application/zip",    fg = "#d4bfff" },
+  { mime = "application/x-tar", fg = "#d4bfff" },
+  { mime = "application/x-bzip*", fg = "#d4bfff" },
+  { mime = "application/x-7z-compressed", fg = "#d4bfff" },
+  { mime = "application/x-rar", fg = "#d4bfff" },
+  { mime = "application/gzip", fg = "#d4bfff" },
+  { mime = "text/*",      fg = "#bae67e" },
+  { mime = "application/json", fg = "#bae67e" },
+  { name = "*.toml", fg = "#bae67e" },
+  { name = "*.yaml", fg = "#bae67e" },
+  { name = "*.yml",  fg = "#bae67e" },
+  { name = "*", is = "exec",   fg = "#73d0ff" },
+  { name = "*", is = "link",   fg = "#95e6cb" },
+  { name = "*", is = "orphan", fg = "#ff3333" },
+]

@@ -1,12 +1,11 @@
 [user]
 	name = Chena
-	email = ljc.outlook.be
-
-[init]
-	defaultBranch = main
-
-[pull]
-	rebase = false
-
-[include]
-	path = ~/.gitconfig.local
+	email = ljc@outlook.be
+	signingkey = 2589559CC4352B13
+[core]
+	editor = vim
+	quotepath = false
+[commit]
+	gpgsign = true
+[gpg]
+	program = gpg2
